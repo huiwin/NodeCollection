@@ -1,8 +1,8 @@
 # NodeCollection Pro 参照文档汇总
 
 > **文档用途**：整合项目所有参照文档，供团队统一阅读、查阅和后续维护。
-> **当前版本**：v2.15.3 (P26 失效上游替换)
-> **最后更新**：2026-11-13
+> **当前版本**：v2.15.4 (P27 上游失败告警降噪)
+> **最后更新**：2026-11-30
 > **仓库地址**：https://github.com/huiwin/NodeCollection
 
 ---
@@ -116,6 +116,7 @@ config.yaml (TG频道)  +  airports.yaml (机场域名)
 | v2.13.0 | 2026-09-07 | minor | P21 告警通知启用 + 上游动态配额 |
 | v2.15.2 | 2026-11-10 | patch | P25.2 修复畸形 URL 崩溃：TG 消息长 token 被正则提取为 https://<72 字符随机 host>，is_safe_url 未校验 DNS label 长度，sub_check 发请求时 urllib3 抛 LocationParseError（ValueError 子类，非 requests.RequestException）被现有捕获漏抓，冒泡导致 #464-#468 连续 5 轮整轮失败；新增 _valid_host（label≤63/整体≤253/字符合法）接入 is_safe_url，sub_check 预检 + except Exception 兜底，check_all_urls future.result 加异常保护，单 URL 异常只剔除不拖垮全程 |
 | v2.15.3 | 2026-11-13 | patch | P26 替换失效上游 Jsnzkpg：订阅域名 sub.445569.xyz 已 NXDOMAIN（本机 DNS 与公共 8.8.8.8 均无解析记录，根域仅剩 SOA），方糖持续告警"部分上游拉取失败 成功 6/7 个, 失败: Jsnzkpg"；作者仓库 Jsnzkpg/Jsnzkpg 仍在更新，README 公布新地址 stymei.445569.xyz（实测 HTTPS 200 / 24400 字节 base64 订阅，解码 120 节点：vless 41、ss 72、vmess 4、hysteria2 3），merge.yaml 更新为新地址并保留 max_nodes=80 |
+| v2.15.4 | 2026-11-30 | patch | P27 上游失败告警降噪：P26 换址后 Jsnzkpg 仍间歇失败（11-27 21:14 起连续 5 轮拉取失败，11-29 20:44 自愈；11-30 06:18 再失败 1 轮后 12:48 恢复），方糖按"任一源失败即推送"每轮告警刷屏。逐轮核对 README 与本地/云端探测确认：源站（Cloudflare DYNAMIC 回源）间歇故障，非本仓库代码问题（云端 Linux 10/10 次 200）。新增 notify_upstream_failures() 分级——≥2 源同时失败立即 warning；单源连续失败刚达 UPSTREAM_DEGRADE_THRESHOLD(3) 轮（进入 degraded 那轮）告警一次，之后不重复；其余单源抖动仅记 info 日志；全挂仍 error |
 ## 3. 目录结构
 
 ```
@@ -985,6 +986,7 @@ MSYS_NO_PATHCONV=1 gh api --method DELETE /repos/huiwin/NodeCollection/git/refs/
 | 2026-09-10 | 实施 v2.14.0 P22.1 微调：抖动复测超时 2s→3s (线上首轮剔除 45 节点过激, 慢速稳定节点被误杀, 3s 减少误杀); 版本号保持 v2.14.0 |
 | 2026-09-09 | 实施 v2.14.0 P22 质量增强：① C 测速抖动检测 — 新增 recheck_jitter (对排序后候选池前 180 节点二次复测, 复测不可达→抖动剔除+health fail_count 衔接, 复测可达→延迟取两轮 max 保守化过滤假快); ② D 质量趋势图 — index.json 新增 quality_history (保留 14 轮), status.html 新增可用率/延迟/输出数历史折线图 (双 Y 轴); ③ 质量卡片新增抖动剔除计数; 版本号 v2.13.0→v2.14.0 |
 | 2026-08-17 | 升级至 v1.4.0：新增上游订阅融合（merge.yaml 白名单 + 拉取重试失败隔离 + 三格式解析 + [ext:] 前缀 + output/merged 独立输出含回退保护 + README 免责声明/来源表）；新增 4.14 节；同步更新第 1/2/3/4/5/7/8 节；本地 10 项单元验证通过 |
+| 2026-11-30 | 实施 v2.15.4 P27 上游失败告警降噪：用户反馈"这两天方糖提示 成功 6/7 个, 失败: Jsnzkpg"；取证确认最近 12 轮 Actions 全部 success，逐轮 README 显示 Jsnzkpg 11-27 21:14 失败→连续 5 轮（11-28 13:14 起 degraded）→11-29 20:44 恢复 112 解析→11-30 06:18 再失败 1 轮→12:48 恢复 124 解析/100%；云端 Linux 5 分钟 10 次探测全 200（1.0-2.6s），本地偶发 connect 20s，判定为源站/Cloudflare 间歇故障而非代码问题，真正问题是"单源单轮失败即推送"导致刷屏；改造 main.py 告警点为 notify_upstream_failures()：≥2 源同时失败立即 warning、单源连续第 3 轮（刚降级）推一次、其余仅 info 日志，全挂仍 error；7 项分级用例全通过（全成功/首轮/第2轮/第3轮降级/已降级后/双源/全挂），py_compile 与 bash -n 通过；版本升至 v2.15.4 |
 
 <!-- 待补充/更新标记：
 - [ ] 新增文件时在此文档第 4 节添加对应小节

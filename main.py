@@ -34,7 +34,7 @@ P17 (v2.9.0) 主订阅源健康治理 + 综合订阅补充修复:
     防止 sub/latest.yaml 只增不减地累积失效源
 """
 
-VERSION = '2.15.3'
+VERSION = '2.15.4'
 
 import re
 import os
@@ -754,6 +754,60 @@ def fetch_all_upstreams(session, upstreams):
 
     logger.info(f'上游拉取完成: 成功 {len(results)}/{len(upstreams)}')
     return results
+
+
+def notify_upstream_failures(upstreams, upstream_texts):
+    """
+    P27 (v2.15.4): 上游拉取失败告警分级，避免单源偶发抖动持续刷屏。
+
+    外部源 (如 stymei.445569.xyz) 由 Cloudflare 前置、源站为 DYNAMIC 回源，
+    源站抖动时会出现单轮拉取失败、下一轮自行恢复的情况；此前只要任何一源失败
+    就推送，导致 11-27~11-30 Jsnzkpg 连续 5 轮失败期间反复告警。
+
+    分级规则：
+    - 2 个及以上源同时失败 -> 立即告警 (大概率是 runner/网络侧问题，需关注)
+    - 单源连续失败刚达到 UPSTREAM_DEGRADE_THRESHOLD 轮 (进入 degraded 那一轮)
+      -> 告警一次，之后继续失败不再重复推送
+    - 其余单源偶发失败 -> 只记日志，不推送
+    """
+    if not upstream_texts:
+        send_alert('❌ 全部上游拉取失败', '综合订阅本次无法更新，保留上次有效数据', 'error')
+        return
+
+    failed = [u.get('name') for u in upstreams if u.get('name') not in upstream_texts]
+    if not failed:
+        return
+
+    prev_health = load_upstream_health()
+    streak = {
+        n: int((prev_health.get(n) or {}).get('fail_count', 0) or 0) + 1
+        for n in failed
+    }
+
+    # 连续失败轮数的展示后缀
+    def _detail(names, suffix=''):
+        return ', '.join(
+            f'{n}(连续 {streak[n]} 轮{suffix})' if streak[n] > 1 else n
+            for n in names
+        )
+
+    if len(failed) >= 2:
+        send_alert(
+            '⚠️ 部分上游拉取失败',
+            f'成功 {len(upstream_texts)}/{len(upstreams)} 个, 失败: {_detail(failed)}',
+            'warning',
+        )
+    elif any(streak[n] == UPSTREAM_DEGRADE_THRESHOLD for n in failed):
+        send_alert(
+            '⚠️ 部分上游拉取失败',
+            f'成功 {len(upstream_texts)}/{len(upstreams)} 个, 失败: {_detail(failed, ", 已降级")}',
+            'warning',
+        )
+    else:
+        logger.info(
+            f'[alert] 单源偶发失败不推送: {_detail(failed)}; '
+            f'连续 {UPSTREAM_DEGRADE_THRESHOLD} 轮或 2 源以上同时失败才告警'
+        )
 
 
 def rename_uri_node(uri, prefix):
@@ -3690,16 +3744,8 @@ def main():
     logger.info('=== 上游订阅融合 ===')
     upstreams = load_upstreams()
     upstream_texts = fetch_all_upstreams(session, upstreams)
-    # P21 (v2.13.0): 上游拉取失败告警
-    if upstream_texts and len(upstream_texts) < len(upstreams):
-        _failed = [u.get('name') for u in upstreams if u.get('name') not in upstream_texts]
-        send_alert(
-            '⚠️ 部分上游拉取失败',
-            f'成功 {len(upstream_texts)}/{len(upstreams)} 个, 失败: {", ".join(_failed)}',
-            'warning',
-        )
-    elif not upstream_texts:
-        send_alert('❌ 全部上游拉取失败', '综合订阅本次无法更新，保留上次有效数据', 'error')
+    # P21 (v2.13.0): 上游拉取失败告警; P27 (v2.15.4): 分级推送，单源偶发不刷屏
+    notify_upstream_failures(upstreams, upstream_texts)
     logger.info(f'[timer] 上游拉取({len(upstreams)} 源): {round(time.time() - _t0, 1)}s')
     _t0 = time.time()
     merged_nodes = generate_merged_format(upstream_texts, upstreams)
