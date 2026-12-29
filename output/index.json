@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-28 20:37:56",
-  "date": "2026/12/12-28",
+  "update_time": "2026-12-29 08:21:02",
+  "date": "2026/12/12-29",
   "formats": {
-    "clash": "clash/12-28.yaml",
-    "v2ray": "v2ray/12-28.txt",
-    "surge&ver=4": "surge/12-28.conf",
-    "mixed": "mixed/12-28.txt",
-    "singbox": "singbox/12-28.json"
+    "clash": "clash/12-29.yaml",
+    "v2ray": "v2ray/12-29.txt",
+    "surge&ver=4": "surge/12-29.conf",
+    "mixed": "mixed/12-29.txt",
+    "singbox": "singbox/12-29.json"
   },
   "latest": {
     "clash": "clash/latest.yaml",
@@ -17,13 +17,13 @@
   },
   "total_urls": 1,
   "merged": {
-    "date": "2026/12/12-28",
+    "date": "2026/12/12-29",
     "formats": {
-      "clash": "merged/12-28.clash.yaml",
-      "v2ray": "merged/12-28.v2ray.txt",
-      "surge": "merged/12-28.surge.conf",
-      "mixed": "merged/12-28.mixed.txt",
-      "singbox": "merged/12-28.singbox.json"
+      "clash": "merged/12-29.clash.yaml",
+      "v2ray": "merged/12-29.v2ray.txt",
+      "surge": "merged/12-29.surge.conf",
+      "mixed": "merged/12-29.mixed.txt",
+      "singbox": "merged/12-29.singbox.json"
     },
     "latest": {
       "clash": "merged/latest.clash.yaml",
@@ -32,11 +32,12 @@
       "mixed": "merged/latest.mixed.txt",
       "singbox": "merged/latest.singbox.json"
     },
-    "total_nodes": 2192,
+    "total_nodes": 403,
     "type": "combined",
-    "main_supplement": 2302,
+    "main_supplement": 20,
     "sources": [
       "FreeNodes",
+      "Jsnzkpg",
       "NoMoreWalls",
       "Pawdroid",
       "free-nodes",
@@ -47,51 +48,51 @@
     "upstream_health": {
       "NoMoreWalls": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       },
       "FreeNodes": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       },
       "Pawdroid": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       },
       "Jsnzkpg": {
-        "fail_count": 4,
-        "last_success": "2026-12-27",
-        "degraded": true
+        "fail_count": 0,
+        "last_success": "2026-12-29",
+        "degraded": false
       },
       "maflya": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       },
       "free18": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       },
       "free-nodes": {
         "fail_count": 0,
-        "last_success": "2026-12-28",
+        "last_success": "2026-12-29",
         "degraded": false
       }
     },
     "quality": {
-      "total_parsed": 2192,
-      "total_available": 2190,
+      "total_parsed": 403,
+      "total_available": 295,
       "excluded": 2,
-      "jitter_excluded": 0,
-      "truncated": 1966,
+      "jitter_excluded": 106,
+      "truncated": 93,
       "output_count": 150,
-      "availability_rate": 99.9,
-      "avg_latency_ms": 72,
-      "max_latency_ms": 2131,
-      "min_latency_ms": 6,
+      "availability_rate": 73.2,
+      "avg_latency_ms": 160,
+      "max_latency_ms": 3064,
+      "min_latency_ms": 13,
       "node_health": {
         "ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@63.180.254.10:443#[ext:NoMoreWalls]%20tg%E9%A2%91%E9%81%93:%40ripaojiedian%20%231": {
           "fail_count": 0,
@@ -43743,8 +43744,8 @@
         },
         "🇩🇪 12": {
           "fail_count": 0,
-          "last_latency": 181,
-          "last_seen": "2026-12-28",
+          "last_latency": 228,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -58383,16 +58384,16 @@
         },
         "🇩🇪 04": {
           "fail_count": 0,
-          "last_latency": 150,
-          "last_seen": "2026-12-28",
+          "last_latency": 120,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "🇩🇪 05": {
           "fail_count": 0,
-          "last_latency": 150,
-          "last_seen": "2026-12-28",
+          "last_latency": 120,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -105479,8 +105480,8 @@
         },
         "🇩🇪 08": {
           "fail_count": 0,
-          "last_latency": 434,
-          "last_seen": "2026-12-28",
+          "last_latency": 319,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -105496,9 +105497,9 @@
         "20": {
           "fail_count": 2,
           "last_latency": 140,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": true,
-          "cooldown_cycles": 2,
+          "cooldown_cycles": 3,
           "retry_count": 2
         },
         "🇺🇸 64": {
@@ -113383,8 +113384,8 @@
         },
         "🇺🇸 06": {
           "fail_count": 0,
-          "last_latency": 66,
-          "last_seen": "2026-12-28",
+          "last_latency": 43,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -195959,8 +195960,8 @@
         },
         "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1538...": {
           "fail_count": 0,
-          "last_latency": 37,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -196183,8 +196184,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#[ext:NoMoreWalls]%20%F0%9F%87%BF%F0%9F%87%A6[www.v2nodes.com]%20ss-ZA-1336...": {
           "fail_count": 0,
-          "last_latency": 246,
-          "last_seen": "2026-12-28",
+          "last_latency": 248,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -196311,8 +196312,8 @@
         },
         "trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?#[ext:NoMoreWalls]%20%F0%9F%87%B2%F0%9F%87%BE[www.v2nodes.com]%20trojan-MY-...": {
           "fail_count": 0,
-          "last_latency": 202,
-          "last_seen": "2026-12-28",
+          "last_latency": 1262,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -235663,8 +235664,8 @@
         },
         "ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1559...": {
           "fail_count": 0,
-          "last_latency": 33,
-          "last_seen": "2026-12-28",
+          "last_latency": 48,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -310799,8 +310800,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1597...": {
           "fail_count": 0,
-          "last_latency": 144,
-          "last_seen": "2026-12-28",
+          "last_latency": 136,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -344039,8 +344040,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1602...": {
           "fail_count": 0,
-          "last_latency": 111,
-          "last_seen": "2026-12-28",
+          "last_latency": 116,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -364719,8 +364720,8 @@
         },
         "🇩🇪 09": {
           "fail_count": 0,
-          "last_latency": 387,
-          "last_seen": "2026-12-28",
+          "last_latency": 536,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -374007,8 +374008,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#[ext:NoMoreWalls]%20%F0%9F%87%A6%F0%9F%87%B9[www.v2nodes.com]%20ss-AT-1614...": {
           "fail_count": 0,
-          "last_latency": 127,
-          "last_seen": "2026-12-28",
+          "last_latency": 134,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -374728,10 +374729,10 @@
         "🇯🇵 07": {
           "fail_count": 3,
           "last_latency": null,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": true,
-          "cooldown_cycles": 3,
-          "retry_count": 1
+          "cooldown_cycles": 1,
+          "retry_count": 2
         },
         "🇮🇷 64": {
           "fail_count": 0,
@@ -391327,16 +391328,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.162.152.22:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1616...": {
           "fail_count": 0,
-          "last_latency": 122,
-          "last_seen": "2026-12-28",
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.110:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1615...": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 126,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -391375,32 +391376,32 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.201.129:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1616...": {
           "fail_count": 0,
-          "last_latency": 102,
-          "last_seen": "2026-12-28",
+          "last_latency": 114,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.202.215:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1616...%20%231": {
           "fail_count": 0,
-          "last_latency": 101,
-          "last_seen": "2026-12-28",
+          "last_latency": 114,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@142.202.51.22:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1615...": {
           "fail_count": 0,
-          "last_latency": 108,
-          "last_seen": "2026-12-28",
+          "last_latency": 109,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1615...%20%231": {
           "fail_count": 0,
-          "last_latency": 113,
-          "last_seen": "2026-12-28",
+          "last_latency": 111,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -391463,8 +391464,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20ss-SE-1615...": {
           "fail_count": 0,
-          "last_latency": 134,
-          "last_seen": "2026-12-28",
+          "last_latency": 137,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -395063,24 +395064,24 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20ss-SG-1615...": {
           "fail_count": 0,
-          "last_latency": 196,
-          "last_seen": "2026-12-28",
+          "last_latency": 193,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20ss-SG-1615...%20%231": {
           "fail_count": 0,
-          "last_latency": 196,
-          "last_seen": "2026-12-28",
+          "last_latency": 197,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20ss-SG-1615...%20%232": {
           "fail_count": 0,
-          "last_latency": 196,
-          "last_seen": "2026-12-28",
+          "last_latency": 192,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -398095,32 +398096,32 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.27:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1615...%20%231": {
           "fail_count": 0,
-          "last_latency": 102,
-          "last_seen": "2026-12-28",
+          "last_latency": 121,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.142:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1615...%20%232": {
           "fail_count": 0,
-          "last_latency": 123,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.175:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1615...%20%233": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1615...%20%234": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -403911,8 +403912,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY=@156.67.120.205:51628#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1618...": {
           "fail_count": 0,
-          "last_latency": 162,
-          "last_seen": "2026-12-28",
+          "last_latency": 120,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -408903,8 +408904,8 @@
         },
         "ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#[ext:NoMoreWalls]%20%F0%9F%8F%B3[www.v2nodes.com]%20ss-%20%231": {
           "fail_count": 0,
-          "last_latency": 111,
-          "last_seen": "2026-12-25",
+          "last_latency": 140,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -410607,8 +410608,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#[ext:NoMoreWalls]%20%F0%9F%87%A6%F0%9F%87%B1[www.v2nodes.com]%20ss-AL-1490...": {
           "fail_count": 0,
-          "last_latency": 142,
-          "last_seen": "2026-12-28",
+          "last_latency": 154,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -411391,8 +411392,8 @@
         },
         "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpGcmVlTm9kZXNdIPCfh7rwn4e4IOacuuWcuuaOqOiNkDpkYWZlaS5kZSDnvo7lm70gODlfSVBWNCIsICJhZGQiOiAiMTg4LjExNC45OS4xMzciLCAicG9ydCI6ICI0NDMiLCAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9obHMvY2N0djVwaGQubTN1OCIsICJob3N0IjogImd1YW53YW5nLmF3c25vLmNvbSIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJndWFud2FuZy5hd3Nuby5jb20iLCAiZnAiOiAiY2hyb21lIn0=": {
           "fail_count": 0,
-          "last_latency": 7,
-          "last_seen": "2026-12-28",
+          "last_latency": 10,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -411415,8 +411416,8 @@
         },
         "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpGcmVlTm9kZXNdIPCfh7rwn4e4IOacuuWcuuaOqOiNkDpkYWZlaS5kZSDnvo7lm70gMTVfSVBWNCIsICJhZGQiOiAiMTcyLjY3LjE5MC4xNjQiLCAicG9ydCI6ICI0NDMiLCAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9obHMvY2N0djVwaGQubTN1OCIsICJob3N0IjogImd1YW53YW5nLmF3c25vLmNvbSIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJndWFud2FuZy5hd3Nuby5jb20iLCAiZnAiOiAiY2hyb21lIn0=": {
           "fail_count": 0,
-          "last_latency": 7,
-          "last_seen": "2026-12-28",
+          "last_latency": 11,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -411839,8 +411840,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1619...%20%231": {
           "fail_count": 0,
-          "last_latency": 131,
-          "last_seen": "2026-12-28",
+          "last_latency": 136,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -414807,8 +414808,8 @@
         },
         "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@57.131.27.21:8388#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1623...": {
           "fail_count": 0,
-          "last_latency": 117,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -414831,16 +414832,16 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1564...": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 134,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1452...": {
           "fail_count": 0,
-          "last_latency": 141,
-          "last_seen": "2026-12-28",
+          "last_latency": 130,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -421079,8 +421080,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1510...": {
           "fail_count": 0,
-          "last_latency": 116,
-          "last_seen": "2026-12-28",
+          "last_latency": 132,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -422023,8 +422024,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1443...": {
           "fail_count": 0,
-          "last_latency": 134,
-          "last_seen": "2026-12-28",
+          "last_latency": 145,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -423071,8 +423072,8 @@
         },
         "[ext:maflya] ★ ✈️TG频道👉 @flymaf 👈★": {
           "fail_count": 0,
-          "last_latency": 229,
-          "last_seen": "2026-12-28",
+          "last_latency": 242,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -423143,8 +423144,8 @@
         },
         "[ext:maflya] ★8机场节点推荐 https://fo.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 32,
-          "last_seen": "2026-12-28",
+          "last_latency": 65,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -424303,16 +424304,16 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.216:8080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1452...%20%231": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1452...%20%232": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 134,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -424583,8 +424584,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1452...%20%233": {
           "fail_count": 0,
-          "last_latency": 114,
-          "last_seen": "2026-12-28",
+          "last_latency": 132,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -428616,23 +428617,23 @@
         "trojan://5GLNLmNZFM@159.194.246.98:2095?sni=159.194.246.98&type=tcp&fp=chrome#[ext:free-nodes]%20GB%20TROJAN-08%20%7C%20free-nodes": {
           "fail_count": 15,
           "last_latency": null,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": true,
-          "cooldown_cycles": 3,
-          "retry_count": 19
+          "cooldown_cycles": 1,
+          "retry_count": 20
         },
         "trojan://5GLNLmNZFM@159.194.246.98:2083?sni=159.194.246.98&type=tcp&fp=chrome#[ext:free-nodes]%20FR%20TROJAN-24%20%7C%20free-nodes": {
           "fail_count": 14,
           "last_latency": null,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": true,
-          "cooldown_cycles": 3,
-          "retry_count": 19
+          "cooldown_cycles": 1,
+          "retry_count": 20
         },
         "trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#[ext:free-nodes]%20TW%20TROJAN-29%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 239,
-          "last_seen": "2026-12-28",
+          "last_latency": 223,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -429080,7 +429081,7 @@
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.18:19999#[ext:free-nodes]%20%E6%9C%AA%E7%9F%A5%20SS-04%20%7C%20free-nodes": {
           "fail_count": 0,
           "last_latency": 140,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -429135,16 +429136,16 @@
         },
         "[ext:maflya] ★6机场推荐 https://fo.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 47,
-          "last_seen": "2026-12-28",
+          "last_latency": 74,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] ★7机场推荐 https://fo.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 39,
-          "last_seen": "2026-12-28",
+          "last_latency": 46,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -429319,8 +429320,8 @@
         },
         "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20trojan-SG-...": {
           "fail_count": 0,
-          "last_latency": 69,
-          "last_seen": "2026-12-28",
+          "last_latency": 72,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -430127,8 +430128,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1619...%20%233": {
           "fail_count": 0,
-          "last_latency": 144,
-          "last_seen": "2026-12-28",
+          "last_latency": 136,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -430351,8 +430352,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1619...%20%232": {
           "fail_count": 0,
-          "last_latency": 128,
-          "last_seen": "2026-12-28",
+          "last_latency": 137,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -431559,72 +431560,72 @@
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...": {
           "fail_count": 0,
-          "last_latency": 141,
-          "last_seen": "2026-12-28",
+          "last_latency": 126,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.245.25:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 135,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 138,
-          "last_seen": "2026-12-28",
+          "last_latency": 130,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%233": {
           "fail_count": 0,
-          "last_latency": 147,
-          "last_seen": "2026-12-28",
+          "last_latency": 130,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.167:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%234": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 133,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%235": {
           "fail_count": 0,
-          "last_latency": 141,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%236": {
           "fail_count": 0,
-          "last_latency": 135,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%237": {
           "fail_count": 0,
-          "last_latency": 135,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.189:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%238": {
           "fail_count": 0,
-          "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -435423,8 +435424,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#[ext:NoMoreWalls]%20%F0%9F%87%A6%F0%9F%87%BA[www.v2nodes.com]%20ss-AU-1625...": {
           "fail_count": 0,
-          "last_latency": 176,
-          "last_seen": "2026-12-28",
+          "last_latency": 162,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -435455,8 +435456,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%BF[www.v2nodes.com]%20ss-CZ-1625...": {
           "fail_count": 0,
-          "last_latency": 132,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -435607,8 +435608,8 @@
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2311": {
           "fail_count": 0,
-          "last_latency": 113,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -435623,16 +435624,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#[ext:NoMoreWalls]%20%F0%9F%87%B2%F0%9F%87%A9[www.v2nodes.com]%20ss-MD-1625...": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#[ext:NoMoreWalls]%20%F0%9F%87%B2%F0%9F%87%BE[www.v2nodes.com]%20ss-MY-1625...": {
           "fail_count": 0,
-          "last_latency": 203,
-          "last_seen": "2026-12-28",
+          "last_latency": 199,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -435767,16 +435768,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@123.31.38.177:19999#[ext:NoMoreWalls]%20%F0%9F%87%BB%F0%9F%87%B3[www.v2nodes.com]%20ss-VN-1625...": {
           "fail_count": 0,
-          "last_latency": 234,
-          "last_seen": "2026-12-28",
+          "last_latency": 217,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20trojan-FR-...%20%232": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 119,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -436223,8 +436224,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B1[www.v2nodes.com]%20ss-IL-1625...": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 151,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -436991,8 +436992,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AD%F0%9F%87%B0[www.v2nodes.com]%20ss-HK-1625...": {
           "fail_count": 0,
-          "last_latency": 192,
-          "last_seen": "2026-12-28",
+          "last_latency": 188,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437023,16 +437024,16 @@
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%239": {
           "fail_count": 0,
-          "last_latency": 128,
-          "last_seen": "2026-12-28",
+          "last_latency": 135,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.30:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2310": {
           "fail_count": 0,
-          "last_latency": 116,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437063,8 +437064,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20ss-SE-1625...": {
           "fail_count": 0,
-          "last_latency": 131,
-          "last_seen": "2026-12-28",
+          "last_latency": 141,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437623,8 +437624,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.27:19999#[ext:free-nodes]%20%E6%9C%AA%E7%9F%A5%20SS-05%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 133,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437679,8 +437680,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.191.111.29:19999#[ext:NoMoreWalls]%20%F0%9F%87%A7%F0%9F%87%AA[www.v2nodes.com]%20ss-BE-1625...": {
           "fail_count": 0,
-          "last_latency": 109,
-          "last_seen": "2026-12-28",
+          "last_latency": 120,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437943,8 +437944,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.222.112.197:19999#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1625...": {
           "fail_count": 0,
-          "last_latency": 115,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -437983,8 +437984,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#[ext:NoMoreWalls]%20%F0%9F%87%B5%F0%9F%87%B9[www.v2nodes.com]%20ss-PT-1625...": {
           "fail_count": 0,
-          "last_latency": 147,
-          "last_seen": "2026-12-28",
+          "last_latency": 139,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -439695,24 +439696,24 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.60:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1625...": {
           "fail_count": 0,
-          "last_latency": 134,
-          "last_seen": "2026-12-28",
+          "last_latency": 135,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.177:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 133,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.118:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 127,
-          "last_seen": "2026-12-28",
+          "last_latency": 129,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -439720,15 +439721,15 @@
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.65:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1625...%20%233": {
           "fail_count": 0,
           "last_latency": 133,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.63:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1625...%20%234": {
           "fail_count": 0,
-          "last_latency": 127,
-          "last_seen": "2026-12-28",
+          "last_latency": 135,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -439839,16 +439840,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.144:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 121,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.210:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 150,
-          "last_seen": "2026-12-28",
+          "last_latency": 121,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -439895,72 +439896,72 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.199.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B8[www.v2nodes.com]%20ss-IS-1625...": {
           "fail_count": 0,
-          "last_latency": 121,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.133.192.254:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B8[www.v2nodes.com]%20ss-IS-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 152,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2312": {
           "fail_count": 0,
-          "last_latency": 113,
-          "last_seen": "2026-12-28",
+          "last_latency": 130,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.130.59:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2313": {
           "fail_count": 0,
-          "last_latency": 113,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.223:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2314": {
           "fail_count": 0,
-          "last_latency": 112,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2315": {
           "fail_count": 0,
-          "last_latency": 1183,
-          "last_seen": "2026-12-28",
+          "last_latency": 132,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2316": {
           "fail_count": 0,
-          "last_latency": 112,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2317": {
           "fail_count": 0,
-          "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2318": {
           "fail_count": 0,
-          "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -439968,31 +439969,31 @@
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2319": {
           "fail_count": 0,
           "last_latency": 128,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.249.190:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2320": {
           "fail_count": 0,
-          "last_latency": 166,
-          "last_seen": "2026-12-26",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2321": {
           "fail_count": 0,
-          "last_latency": 166,
-          "last_seen": "2026-12-26",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2322": {
           "fail_count": 0,
-          "last_latency": 165,
-          "last_seen": "2026-12-26",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -440015,8 +440016,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B5%F0%9F%87%B1[www.v2nodes.com]%20ss-PL-1625...": {
           "fail_count": 0,
-          "last_latency": 131,
-          "last_seen": "2026-12-28",
+          "last_latency": 146,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -442127,16 +442128,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.45:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1625...": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 118,
-          "last_seen": "2026-12-28",
+          "last_latency": 126,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -442167,24 +442168,24 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.162:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1625...": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 120,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.13:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 112,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.30:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 138,
-          "last_seen": "2026-12-28",
+          "last_latency": 114,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -442223,16 +442224,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.191:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%235": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 115,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q=@66.163.117.245:443#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%236": {
           "fail_count": 0,
-          "last_latency": 136,
-          "last_seen": "2026-12-28",
+          "last_latency": 111,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -442463,8 +442464,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20ss-SG-1626...": {
           "fail_count": 0,
-          "last_latency": 198,
-          "last_seen": "2026-12-28",
+          "last_latency": 194,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -443927,24 +443928,24 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.87:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1626...": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.92.58.36:19999#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 154,
-          "last_seen": "2026-12-28",
+          "last_latency": 119,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.134.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1626...": {
           "fail_count": 0,
-          "last_latency": 99,
-          "last_seen": "2026-12-28",
+          "last_latency": 112,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -444055,8 +444056,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.82:19999#[ext:NoMoreWalls]%20%F0%9F%87%B2%F0%9F%87%A9[www.v2nodes.com]%20ss-MD-1626...": {
           "fail_count": 0,
-          "last_latency": 123,
-          "last_seen": "2026-12-28",
+          "last_latency": 117,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -445031,32 +445032,32 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.149:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 117,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.66:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%233": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 116,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.64:19999#[ext:NoMoreWalls]%20%F0%9F%87%AC%F0%9F%87%A7[www.v2nodes.com]%20ss-GB-1625...%20%234": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 111,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.119:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 143,
-          "last_seen": "2026-12-28",
+          "last_latency": 136,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -445599,16 +445600,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.81:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 116,
-          "last_seen": "2026-12-28",
+          "last_latency": 126,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1625...%20%233": {
           "fail_count": 0,
-          "last_latency": 123,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -445775,8 +445776,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%BF[www.v2nodes.com]%20ss-NZ-1626...": {
           "fail_count": 0,
-          "last_latency": 200,
-          "last_seen": "2026-12-28",
+          "last_latency": 156,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -448039,8 +448040,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.176.255.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B1[www.v2nodes.com]%20ss-IL-1626...": {
           "fail_count": 0,
-          "last_latency": 148,
-          "last_seen": "2026-12-28",
+          "last_latency": 151,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -448719,16 +448720,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#[ext:free-nodes]%20%E6%9C%AA%E7%9F%A5%20SS-06%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 137,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999?#[ext:free-nodes]%20DE%20SS-52%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 128,
-          "last_seen": "2026-12-28",
+          "last_latency": 136,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -450079,8 +450080,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#[ext:free-nodes]%20DE%20SS-48%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_latency": 135,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -451279,8 +451280,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...": {
           "fail_count": 0,
-          "last_latency": 32,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -453151,8 +453152,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.72:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1626...": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -453199,8 +453200,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:2999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1619...": {
           "fail_count": 0,
-          "last_latency": 164,
-          "last_seen": "2026-12-28",
+          "last_latency": 139,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -455735,8 +455736,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...": {
           "fail_count": 0,
-          "last_latency": 170,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -455751,32 +455752,32 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.25:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...%20%232": {
           "fail_count": 0,
-          "last_latency": 165,
-          "last_seen": "2026-12-28",
+          "last_latency": 132,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...%20%233": {
           "fail_count": 0,
-          "last_latency": 170,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.81:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...%20%234": {
           "fail_count": 0,
-          "last_latency": 170,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.171:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...%20%235": {
           "fail_count": 0,
-          "last_latency": 164,
-          "last_seen": "2026-12-28",
+          "last_latency": 137,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -455919,8 +455920,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.101:19999#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20ss-IT-1625...": {
           "fail_count": 0,
-          "last_latency": 142,
-          "last_seen": "2026-12-28",
+          "last_latency": 139,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -455967,8 +455968,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20ss-SE-1626...": {
           "fail_count": 0,
-          "last_latency": 131,
-          "last_seen": "2026-12-28",
+          "last_latency": 139,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -455976,7 +455977,7 @@
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.27:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AA[www.v2nodes.com]%20ss-SE-1626...%20%231": {
           "fail_count": 0,
           "last_latency": 139,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -458031,24 +458032,24 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%A6%F0%9F%87%BA[www.v2nodes.com]%20ss-AU-1626...": {
           "fail_count": 0,
-          "last_latency": 174,
-          "last_seen": "2026-12-28",
+          "last_latency": 162,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1626...": {
           "fail_count": 0,
-          "last_latency": 35,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.27:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...%20%231": {
           "fail_count": 0,
-          "last_latency": 33,
-          "last_seen": "2026-12-28",
+          "last_latency": 44,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -458079,16 +458080,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.72:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...%20%235": {
           "fail_count": 0,
-          "last_latency": 32,
-          "last_seen": "2026-12-28",
+          "last_latency": 45,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.54:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 123,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -458183,8 +458184,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 118,
-          "last_seen": "2026-12-28",
+          "last_latency": 126,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -460207,8 +460208,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.233.63:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%AD[www.v2nodes.com]%20ss-CH-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 174,
-          "last_seen": "2026-12-28",
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -460223,8 +460224,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.180:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...%20%232": {
           "fail_count": 0,
-          "last_latency": 114,
-          "last_seen": "2026-12-28",
+          "last_latency": 117,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -461919,8 +461920,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.117:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...%20%233": {
           "fail_count": 0,
-          "last_latency": 33,
-          "last_seen": "2026-12-28",
+          "last_latency": 46,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -461943,8 +461944,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...%20%235": {
           "fail_count": 0,
-          "last_latency": 121,
-          "last_seen": "2026-12-28",
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -461991,8 +461992,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.63:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%B8[www.v2nodes.com]%20ss-ES-1626...%20%232": {
           "fail_count": 0,
-          "last_latency": 120,
-          "last_seen": "2026-12-28",
+          "last_latency": 129,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -462047,8 +462048,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.134.118.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%B1%F0%9F%87%B0[www.v2nodes.com]%20ss-LK-1626...": {
           "fail_count": 0,
-          "last_latency": 200,
-          "last_seen": "2026-12-28",
+          "last_latency": 202,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -462647,16 +462648,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 24,
-          "last_seen": "2026-12-28",
+          "last_latency": 46,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.198:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...%20%232": {
           "fail_count": 0,
-          "last_latency": 24,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -462687,8 +462688,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.197.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%AA%F0%9F%87%AA[www.v2nodes.com]%20ss-EE-1626...": {
           "fail_count": 0,
-          "last_latency": 156,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -463223,40 +463224,40 @@
         },
         "[ext:maflya] ★自动发卡网 https://f.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 1172,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] ★Best优选 https://best.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 212,
-          "last_seen": "2026-12-28",
+          "last_latency": 1211,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] ★防红链接生成器 https://fhlj.pages.dev ★": {
           "fail_count": 0,
-          "last_latency": 534,
-          "last_seen": "2026-12-28",
+          "last_latency": 1292,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] ★R2极速云盘 https://r2.maflya.com ★": {
           "fail_count": 0,
-          "last_latency": 110,
-          "last_seen": "2026-12-28",
+          "last_latency": 116,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] ★资源导航 https://maflya.com/ ★": {
           "fail_count": 0,
-          "last_latency": 137,
-          "last_seen": "2026-12-28",
+          "last_latency": 130,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -476679,32 +476680,32 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.32.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1626...": {
           "fail_count": 0,
-          "last_latency": 49,
-          "last_seen": "2026-12-28",
+          "last_latency": 67,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@67.220.74.31:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1626...%20%232": {
           "fail_count": 0,
-          "last_latency": 81,
-          "last_seen": "2026-12-28",
+          "last_latency": 42,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.99.82.25:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1626...%20%233": {
           "fail_count": 0,
-          "last_latency": 66,
-          "last_seen": "2026-12-28",
+          "last_latency": 48,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.4.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1626...%20%234": {
           "fail_count": 0,
-          "last_latency": 30,
-          "last_seen": "2026-12-28",
+          "last_latency": 31,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -476751,8 +476752,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#[ext:free-nodes]%20DE%20SS-53%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 141,
-          "last_seen": "2026-12-28",
+          "last_latency": 138,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -476879,16 +476880,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.153:19999#[ext:NoMoreWalls]%20%F0%9F%87%A8%F0%9F%87%A6[www.v2nodes.com]%20ss-CA-1625...%20%234": {
           "fail_count": 0,
-          "last_latency": 33,
-          "last_seen": "2026-12-28",
+          "last_latency": 49,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.81:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...%20%233": {
           "fail_count": 0,
-          "last_latency": 115,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -477991,8 +477992,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.99:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...%20%234": {
           "fail_count": 0,
-          "last_latency": 113,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -478183,8 +478184,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#[ext:NoMoreWalls]%20%F0%9F%87%B5%F0%9F%87%B1[www.v2nodes.com]%20ss-PL-1626...": {
           "fail_count": 0,
-          "last_latency": 173,
-          "last_seen": "2026-12-28",
+          "last_latency": 146,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -478415,8 +478416,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#[ext:free-nodes]%20DE%20SS-54%20%7C%20free-nodes": {
           "fail_count": 0,
-          "last_latency": 142,
-          "last_seen": "2026-12-28",
+          "last_latency": 141,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -478567,16 +478568,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.27:19999#[ext:NoMoreWalls]%20%F0%9F%87%A7%F0%9F%87%B7[www.v2nodes.com]%20ss-BR-1626...": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 153,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.177.109.35:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1626...": {
           "fail_count": 0,
-          "last_latency": 115,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -478599,8 +478600,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.122.186.45:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 69,
-          "last_seen": "2026-12-28",
+          "last_latency": 30,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -478639,8 +478640,8 @@
         },
         "trojan://fa44af33-4a12-4967-838a-23cbf2c1b21f@38.106.19.247:22301?allowInsecure=1&sni=qwec35.sadmartini.com#[ext:NoMoreWalls]%20%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian": {
           "fail_count": 0,
-          "last_latency": 78,
-          "last_seen": "2026-12-28",
+          "last_latency": 62,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -479016,9 +479017,9 @@
         "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#[CA] [ext:NoMoreWalls] JP_speednode_0046": {
           "fail_count": 2,
           "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": true,
-          "cooldown_cycles": 2,
+          "cooldown_cycles": 3,
           "retry_count": 1
         },
         "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HuvCfh7gg576O5Zu9NHxAcmlwYW9qaWVkaWFuIiwgImFkZCI6ICIxODguMjA4LjQ5LjE1IiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9": {
@@ -479327,16 +479328,16 @@
         },
         "[ext:Jsnzkpg] 裤佬软件库526900.xyz 06": {
           "fail_count": 0,
-          "last_latency": 150,
-          "last_seen": "2026-12-27",
+          "last_latency": 155,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:Jsnzkpg] 裤佬软件库526900.xyz 12": {
-          "fail_count": 0,
-          "last_latency": 147,
-          "last_seen": "2026-12-27",
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -479983,16 +479984,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.212.54:19999#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1626...": {
           "fail_count": 0,
-          "last_latency": 151,
-          "last_seen": "2026-12-28",
+          "last_latency": 117,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.212.36:19999#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1626...%20%231": {
           "fail_count": 0,
-          "last_latency": 147,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -481399,8 +481400,8 @@
         },
         "trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#[ext:NoMoreWalls]%20%F0%9F%87%AE%F0%9F%87%B9[www.v2nodes.com]%20trojan-IT-...": {
           "fail_count": 0,
-          "last_latency": 2131,
-          "last_seen": "2026-12-28",
+          "last_latency": 3064,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -481622,9 +481623,9 @@
           "retry_count": 0
         },
         "[ext:Jsnzkpg] 裤佬软件库526900.xyz 13": {
-          "fail_count": 0,
-          "last_latency": 150,
-          "last_seen": "2026-12-27",
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -481679,136 +481680,136 @@
         },
         "[ext:maflya] https://f.maflya.com 👈12-A12-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 31,
-          "last_seen": "2026-12-28",
+          "last_latency": 62,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈14-A14-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 32,
-          "last_seen": "2026-12-28",
+          "last_latency": 65,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈19-A19-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 29,
-          "last_seen": "2026-12-28",
+          "last_latency": 41,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 美国US20-A20-SS-D1": {
           "fail_count": 0,
-          "last_latency": 44,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈25-A25-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 46,
-          "last_seen": "2026-12-28",
+          "last_latency": 44,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈28-A28-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 44,
-          "last_seen": "2026-12-28",
+          "last_latency": 43,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈49-A49-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 106,
-          "last_seen": "2026-12-28",
+          "last_latency": 121,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈54-A54-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 131,
-          "last_seen": "2026-12-28",
+          "last_latency": 137,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈74-A74-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 207,
-          "last_seen": "2026-12-28",
+          "last_latency": 211,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈77-A77-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 206,
-          "last_seen": "2026-12-28",
+          "last_latency": 217,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 日本JP1-A99-SOCKS5-D2": {
           "fail_count": 0,
-          "last_latency": 142,
-          "last_seen": "2026-12-28",
+          "last_latency": 140,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 荷兰NL2-A100-HTTPS-D2": {
           "fail_count": 0,
-          "last_latency": 119,
-          "last_seen": "2026-12-28",
+          "last_latency": 117,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 美国US3-A101-HTTPS-D2": {
           "fail_count": 0,
-          "last_latency": 73,
-          "last_seen": "2026-12-28",
+          "last_latency": 70,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 美国US4-A102-HTTPS-D2": {
-          "fail_count": 0,
-          "last_latency": 43,
-          "last_seen": "2026-12-28",
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 法国FR5-A103-HTTPS-D2": {
           "fail_count": 0,
-          "last_latency": 122,
-          "last_seen": "2026-12-28",
+          "last_latency": 119,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈2-A105-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 217,
-          "last_seen": "2026-12-28",
+          "last_latency": 222,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈3-A106-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 220,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -481816,199 +481817,199 @@
         "[ext:maflya] https://f.maflya.com 👈4-A107-SOCKS5-D3": {
           "fail_count": 0,
           "last_latency": 223,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈5-A108-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 222,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈6-A109-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 211,
-          "last_seen": "2026-12-28",
+          "last_latency": 206,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈7-A110-HTTP-D3": {
           "fail_count": 0,
-          "last_latency": 205,
-          "last_seen": "2026-12-28",
+          "last_latency": 223,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈8-A111-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 221,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈9-A112-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 220,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈10-A113-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 216,
-          "last_seen": "2026-12-28",
+          "last_latency": 223,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈11-A114-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 222,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈12-A115-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 208,
-          "last_seen": "2026-12-28",
+          "last_latency": 206,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 韩国KR13-A116-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 171,
-          "last_seen": "2026-12-28",
+          "last_latency": 1171,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈14-A117-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 209,
-          "last_seen": "2026-12-28",
+          "last_latency": 208,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈15-A118-SOCKS5-D3": {
-          "fail_count": 1,
+          "fail_count": 2,
           "last_latency": 71,
-          "last_seen": "2026-12-28",
-          "cooling_down": false,
+          "last_seen": "2026-12-29",
+          "cooling_down": true,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈16-A119-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 219,
-          "last_seen": "2026-12-28",
+          "last_latency": 221,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈17-A120-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 218,
-          "last_seen": "2026-12-28",
+          "last_latency": 225,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈18-A121-SOCKS5-D3": {
           "fail_count": 0,
-          "last_latency": 216,
-          "last_seen": "2026-12-28",
+          "last_latency": 224,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈1-A122-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 121,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈2-A123-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 114,
-          "last_seen": "2026-12-28",
+          "last_latency": 108,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈3-A124-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 246,
-          "last_seen": "2026-12-28",
+          "last_latency": 206,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[JP] [ext:maflya] https://f.maflya.com 👈4-A125-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 163,
-          "last_seen": "2026-12-28",
+          "last_latency": 194,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈5-A126-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 107,
-          "last_seen": "2026-12-28",
+          "last_latency": 116,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈7-A128-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 108,
-          "last_seen": "2026-12-28",
+          "last_latency": 116,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈8-A129-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 116,
-          "last_seen": "2026-12-28",
+          "last_latency": 113,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈9-A130-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 40,
-          "last_seen": "2026-12-28",
+          "last_latency": 35,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈10-A131-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 117,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[TW] [ext:maflya] https://f.maflya.com 👈13-A132-HTTPS-D4": {
           "fail_count": 0,
-          "last_latency": 240,
-          "last_seen": "2026-12-28",
+          "last_latency": 224,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -487271,8 +487272,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.9:19999#[ext:NoMoreWalls]%20%F0%9F%8F%B3[www.v2nodes.com]%20ss-": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 153,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -487335,8 +487336,8 @@
         },
         "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#[ext:NoMoreWalls]%20%F0%9F%87%AB%F0%9F%87%B7[www.v2nodes.com]%20ss-FR-1627...": {
           "fail_count": 0,
-          "last_latency": 1162,
-          "last_seen": "2026-12-28",
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -487719,48 +487720,48 @@
         },
         "[ext:maflya] 美国US18-A18-SS-D1": {
           "fail_count": 0,
-          "last_latency": 50,
-          "last_seen": "2026-12-28",
+          "last_latency": 47,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈21-A21-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 47,
-          "last_seen": "2026-12-28",
+          "last_latency": 33,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈24-A24-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 62,
-          "last_seen": "2026-12-28",
+          "last_latency": 25,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] 德国DE30-A30-SS-D1": {
           "fail_count": 0,
-          "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈31-A31-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 43,
-          "last_seen": "2026-12-28",
+          "last_latency": 50,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈42-A42-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 121,
-          "last_seen": "2026-12-28",
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -487768,87 +487769,87 @@
         "[ext:maflya] https://f.maflya.com 👈44-A44-SS-D1": {
           "fail_count": 0,
           "last_latency": 144,
-          "last_seen": "2026-12-28",
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈45-A45-SS-D1": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 151,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈47-A47-SS-D1": {
           "fail_count": 0,
-          "last_latency": 153,
-          "last_seen": "2026-12-28",
+          "last_latency": 145,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈48-A48-SS-D1": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 148,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈57-A57-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 152,
-          "last_seen": "2026-12-28",
+          "last_latency": 150,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈58-A58-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 151,
-          "last_seen": "2026-12-28",
+          "last_latency": 150,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈62-A62-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 147,
-          "last_seen": "2026-12-28",
+          "last_latency": 148,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈64-A64-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 151,
-          "last_seen": "2026-12-28",
+          "last_latency": 146,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈65-A65-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 142,
-          "last_seen": "2026-12-28",
+          "last_latency": 150,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈66-A66-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 151,
-          "last_seen": "2026-12-28",
+          "last_latency": 142,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "[ext:maflya] https://f.maflya.com 👈69-A69-VMESS-D1": {
           "fail_count": 0,
-          "last_latency": 146,
-          "last_seen": "2026-12-28",
+          "last_latency": 142,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -491527,8 +491528,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1627...%20%231": {
           "fail_count": 0,
-          "last_latency": 125,
-          "last_seen": "2026-12-28",
+          "last_latency": 124,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -491879,8 +491880,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.36:19999#[ext:NoMoreWalls]%20%F0%9F%87%A7%F0%9F%87%B7[www.v2nodes.com]%20ss-BR-1627...": {
           "fail_count": 0,
-          "last_latency": 153,
-          "last_seen": "2026-12-28",
+          "last_latency": 149,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -491935,48 +491936,48 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%AC[www.v2nodes.com]%20ss-NG-1627...": {
           "fail_count": 0,
-          "last_latency": 207,
-          "last_seen": "2026-12-28",
+          "last_latency": 209,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.63.29:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...": {
           "fail_count": 0,
-          "last_latency": 37,
-          "last_seen": "2026-12-28",
+          "last_latency": 32,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.116.173.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...%20%231": {
           "fail_count": 0,
-          "last_latency": 44,
-          "last_seen": "2026-12-28",
+          "last_latency": 48,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.116.173.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...%20%232": {
           "fail_count": 0,
-          "last_latency": 22,
-          "last_seen": "2026-12-28",
+          "last_latency": 41,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.108.41.72:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...%20%233": {
           "fail_count": 0,
-          "last_latency": 84,
-          "last_seen": "2026-12-28",
+          "last_latency": 35,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@66.163.114.246:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...%20%234": {
           "fail_count": 0,
-          "last_latency": 22,
-          "last_seen": "2026-12-28",
+          "last_latency": 36,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494479,16 +494480,16 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.45:19999#[ext:NoMoreWalls]%20%F0%9F%87%A7%F0%9F%87%B7[www.v2nodes.com]%20ss-BR-1627...%20%231": {
           "fail_count": 0,
-          "last_latency": 151,
-          "last_seen": "2026-12-28",
+          "last_latency": 150,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.213.54:19999#[ext:NoMoreWalls]%20%F0%9F%87%A7%F0%9F%87%B7[www.v2nodes.com]%20ss-BR-1627...%20%232": {
           "fail_count": 0,
-          "last_latency": 143,
-          "last_seen": "2026-12-28",
+          "last_latency": 151,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494527,8 +494528,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.153.62.145:19999#[ext:NoMoreWalls]%20%E5%BE%B7%E5%9B%BD%7C%40ripaojiedian": {
           "fail_count": 0,
-          "last_latency": 123,
-          "last_seen": "2026-12-28",
+          "last_latency": 128,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494655,8 +494656,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.124.168.9:19999#[ext:NoMoreWalls]%20%F0%9F%87%B8%F0%9F%87%AC[www.v2nodes.com]%20ss-SG-1627...": {
           "fail_count": 0,
-          "last_latency": 196,
-          "last_seen": "2026-12-28",
+          "last_latency": 194,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494671,8 +494672,8 @@
         },
         "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.208.49.18:19999#[ext:NoMoreWalls]%20%F0%9F%87%BA%F0%9F%87%B8[www.v2nodes.com]%20ss-US-1627...%20%235": {
           "fail_count": 0,
-          "last_latency": 47,
-          "last_seen": "2026-12-28",
+          "last_latency": 59,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494703,8 +494704,8 @@
         },
         "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HuvCfh7gg576O5Zu9NHxAcmlwYW9qaWVkaWFuIiwgImFkZCI6ICIxNzMuMjMyLjE4Ni4zNSIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9": {
           "fail_count": 0,
-          "last_latency": 31,
-          "last_seen": "2026-12-28",
+          "last_latency": 66,
+          "last_seen": "2026-12-29",
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
@@ -494868,6 +494869,1230 @@
           "cooling_down": false,
           "cooldown_cycles": 0,
           "retry_count": 0
+        },
+        "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND06Q01CTW5TUCtEaUQxdVduWDVZZXRtUkxYSHV3ejVwMHZKNWlaVEVPam5aTT0=@dc.goharirad.sbs:55315#[ext:NoMoreWalls]%20%F0%9F%87%A9%F0%9F%87%AA[www.v2nodes.com]%20ss-DE-1627...": {
+          "fail_count": 0,
+          "last_latency": 303,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#[ext:NoMoreWalls]%20%F0%9F%87%AF%F0%9F%87%B5[www.v2nodes.com]%20ss-JP-1625...%20%2323": {
+          "fail_count": 0,
+          "last_latency": 127,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKUFlmelEwUVV0MDdDMFlFOWJLZVFyVjBvblpxSm9wbA==@213.176.16.147:1080#[ext:NoMoreWalls]%20%F0%9F%87%B3%F0%9F%87%B1[www.v2nodes.com]%20ss-NL-1625...%20%231": {
+          "fail_count": 0,
+          "last_latency": 121,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.63:19999#[ext:NoMoreWalls]%20%F0%9F%8F%B3[www.v2nodes.com]%20ss-%20%232": {
+          "fail_count": 0,
+          "last_latency": 139,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.106.176.112:19999#[ext:NoMoreWalls]%20%F0%9F%8F%B3[www.v2nodes.com]%20ss-%20%233": {
+          "fail_count": 0,
+          "last_latency": 36,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDUiLCAiYWRkIjogIjE1MS4yNDIuMzEuMTc3IiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJzbmkiOiAieG1maGxweS5jb20iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWV9": {
+          "fail_count": 0,
+          "last_latency": 119,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDciLCAiYWRkIjogIjY0LjIwNC4xNDcuMjMzIiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0=": {
+          "fail_count": 0,
+          "last_latency": 131,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDgiLCAiYWRkIjogIjY0LjIwNC4xNDcuODAiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==": {
+          "fail_count": 0,
+          "last_latency": 119,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDEwIiwgImFkZCI6ICI4Mi4xNTMuNjIuMTcxIiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0=": {
+          "fail_count": 0,
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqPCfh60g55Ge5aOrIHwgQ0hFIiwgImFkZCI6ICIxNzguODMuMjA5LjY5IiwgInBvcnQiOiAxMTM3MSwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9": {
+          "fail_count": 0,
+          "last_latency": 143,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDQiLCAiYWRkIjogIjE1MS4yNDIuMzEuMTI1IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIn0=": {
+          "fail_count": 0,
+          "last_latency": 123,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDYiLCAiYWRkIjogIjY0LjIwNC4xNDcuMTM0IiwgInBvcnQiOiAxMjcwLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIn0=": {
+          "fail_count": 0,
+          "last_latency": 122,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "vmess://eyJ2IjogIjIiLCAicHMiOiAiW2V4dDpOb01vcmVXYWxsc10g8J+HqfCfh6og5b635Zu9IHwgREVVIDkiLCAiYWRkIjogIjY0LjIwNC4xNDcuOTgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==": {
+          "fail_count": 0,
+          "last_latency": 118,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.149:19999#[ext:Pawdroid]%20%E7%BE%8E%E5%9B%BD%2B%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8": {
+          "fail_count": 0,
+          "last_latency": 121,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 获取时间：2026-12-29 00:21:03 (UTC)": {
+          "fail_count": 0,
+          "last_latency": 75,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK1-A146-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK2-A147-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK3-A148-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK4-A149-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK5-A150-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK6-A151-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK7-A152-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK8-A153-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK9-A154-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK10-A155-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK11-A156-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK12-A157-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK13-A158-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK14-A159-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK15-A160-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK16-A161-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK17-A162-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK18-A163-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK19-A164-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK20-A165-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK21-A166-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK22-A167-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 香港HK23-A168-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US24-A169-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US25-A170-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US26-A171-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US27-A172-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US28-A173-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US29-A174-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US30-A175-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US31-A176-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US32-A177-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US33-A178-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US34-A179-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US35-A180-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US36-A181-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US37-A182-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US38-A183-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US39-A184-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US40-A185-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US41-A186-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US42-A187-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US43-A188-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US44-A189-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US45-A190-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US46-A191-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US47-A192-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP48-A193-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP49-A194-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP50-A195-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP51-A196-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP52-A197-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP53-A198-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP54-A199-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP55-A200-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP56-A201-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP57-A202-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP58-A203-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP59-A204-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP60-A205-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP61-A206-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP62-A207-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP63-A208-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP64-A209-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP65-A210-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP66-A211-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP67-A212-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP68-A213-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP69-A214-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP70-A215-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP71-A216-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP72-A217-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP73-A218-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 日本JP74-A219-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 荷兰NL75-A220-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US76-A221-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 澳门MO77-A222-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE78-A223-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE79-A224-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE80-A225-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE81-A226-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE82-A227-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈83-A228-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈84-A229-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 法国FR85-A230-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK86-A231-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK87-A232-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK88-A233-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK89-A234-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK90-A235-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK91-A236-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK92-A237-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 英国UK93-A238-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 德国DE94-A239-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈95-A240-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US96-A241-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈97-A242-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈98-A243-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈99-A244-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈100-A245-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 韩国KR101-A246-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 韩国KR102-A247-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 韩国KR103-A248-SS-D5": {
+          "fail_count": 2,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 韩国KR104-A249-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW105-A250-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW106-A251-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW107-A252-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW108-A253-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW109-A254-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW110-A255-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW111-A256-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW112-A257-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW113-A258-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 台湾TW114-A259-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈115-A260-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈116-A261-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈117-A262-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US118-A263-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 美国US119-A264-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈120-A265-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈121-A266-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈122-A267-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] https://f.maflya.com 👈123-A268-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈124-A269-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈125-A270-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[CA] [ext:maflya] https://f.maflya.com 👈126-A271-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG127-A272-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG128-A273-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG129-A274-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG130-A275-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG131-A276-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG132-A277-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG133-A278-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG134-A279-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG135-A280-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG136-A281-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG137-A282-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
+        },
+        "[ext:maflya] 新加坡SG138-A283-SS-D5": {
+          "fail_count": 1,
+          "last_latency": null,
+          "last_seen": "2026-12-29",
+          "cooling_down": false,
+          "cooldown_cycles": 0,
+          "retry_count": 0
         }
       }
     },
@@ -494876,29 +496101,36 @@
         "parsed": 27,
         "after_dedup": 2,
         "available": 2,
-        "avg_latency_ms": 8,
+        "avg_latency_ms": 14,
+        "availability_rate": 100.0
+      },
+      "Jsnzkpg": {
+        "parsed": 45,
+        "after_dedup": 1,
+        "available": 1,
+        "avg_latency_ms": 155,
         "availability_rate": 100.0
       },
       "NoMoreWalls": {
-        "parsed": 330,
-        "after_dedup": 194,
-        "available": 191,
-        "avg_latency_ms": 138,
-        "availability_rate": 98.5
+        "parsed": 320,
+        "after_dedup": 172,
+        "available": 171,
+        "avg_latency_ms": 148,
+        "availability_rate": 99.4
       },
       "Pawdroid": {
-        "parsed": 8,
-        "after_dedup": 0,
-        "available": 0,
-        "avg_latency_ms": null,
-        "availability_rate": 0.0
+        "parsed": 11,
+        "after_dedup": 1,
+        "available": 1,
+        "avg_latency_ms": 123,
+        "availability_rate": 100.0
       },
       "free-nodes": {
         "parsed": 61,
-        "after_dedup": 10,
+        "after_dedup": 8,
         "available": 8,
-        "avg_latency_ms": 153,
-        "availability_rate": 80.0
+        "avg_latency_ms": 148,
+        "availability_rate": 100.0
       },
       "free18": {
         "parsed": 4,
@@ -494908,18 +496140,18 @@
         "availability_rate": 0.0
       },
       "maflya": {
-        "parsed": 156,
-        "after_dedup": 69,
-        "available": 68,
-        "avg_latency_ms": 159,
-        "availability_rate": 98.6
+        "parsed": 294,
+        "after_dedup": 103,
+        "available": 67,
+        "avg_latency_ms": 190,
+        "availability_rate": 65.0
       },
       "主订阅": {
         "parsed": 0,
-        "after_dedup": 1915,
-        "available": 1886,
-        "avg_latency_ms": 62,
-        "availability_rate": 98.5
+        "after_dedup": 8,
+        "available": 6,
+        "avg_latency_ms": 232,
+        "availability_rate": 75.0
       }
     },
     "upstream_history": {
@@ -494934,12 +496166,6 @@
           "available": 2,
           "after_dedup": 2,
           "availability_rate": 100.0,
-          "date": "2026-12-26"
-        },
-        {
-          "available": 2,
-          "after_dedup": 2,
-          "availability_rate": 100.0,
           "date": "2026-12-27"
         },
         {
@@ -494983,15 +496209,15 @@
           "after_dedup": 2,
           "availability_rate": 100.0,
           "date": "2026-12-28"
+        },
+        {
+          "available": 2,
+          "after_dedup": 2,
+          "availability_rate": 100.0,
+          "date": "2026-12-29"
         }
       ],
       "Jsnzkpg": [
-        {
-          "available": 37,
-          "after_dedup": 45,
-          "availability_rate": 82.2,
-          "date": "2026-12-25"
-        },
         {
           "available": 38,
           "after_dedup": 45,
@@ -495045,15 +496271,15 @@
           "after_dedup": 36,
           "availability_rate": 83.3,
           "date": "2026-12-27"
+        },
+        {
+          "available": 1,
+          "after_dedup": 1,
+          "availability_rate": 100.0,
+          "date": "2026-12-29"
         }
       ],
       "NoMoreWalls": [
-        {
-          "available": 185,
-          "after_dedup": 187,
-          "availability_rate": 98.9,
-          "date": "2026-12-26"
-        },
         {
           "available": 183,
           "after_dedup": 187,
@@ -495107,15 +496333,15 @@
           "after_dedup": 194,
           "availability_rate": 98.5,
           "date": "2026-12-28"
+        },
+        {
+          "available": 171,
+          "after_dedup": 172,
+          "availability_rate": 99.4,
+          "date": "2026-12-29"
         }
       ],
       "Pawdroid": [
-        {
-          "available": 4,
-          "after_dedup": 4,
-          "availability_rate": 100.0,
-          "date": "2026-12-26"
-        },
         {
           "available": 4,
           "after_dedup": 4,
@@ -495169,15 +496395,15 @@
           "after_dedup": 0,
           "availability_rate": 0.0,
           "date": "2026-12-28"
+        },
+        {
+          "available": 1,
+          "after_dedup": 1,
+          "availability_rate": 100.0,
+          "date": "2026-12-29"
         }
       ],
       "maflya": [
-        {
-          "available": 37,
-          "after_dedup": 37,
-          "availability_rate": 100.0,
-          "date": "2026-12-26"
-        },
         {
           "available": 37,
           "after_dedup": 37,
@@ -495231,15 +496457,15 @@
           "after_dedup": 69,
           "availability_rate": 98.6,
           "date": "2026-12-28"
+        },
+        {
+          "available": 67,
+          "after_dedup": 103,
+          "availability_rate": 65.0,
+          "date": "2026-12-29"
         }
       ],
       "主订阅": [
-        {
-          "available": 50,
-          "after_dedup": 50,
-          "availability_rate": 100.0,
-          "date": "2026-12-26"
-        },
         {
           "available": 213,
           "after_dedup": 229,
@@ -495293,17 +496519,17 @@
           "after_dedup": 1915,
           "availability_rate": 98.5,
           "date": "2026-12-28"
+        },
+        {
+          "available": 6,
+          "after_dedup": 8,
+          "availability_rate": 75.0,
+          "date": "2026-12-29"
         }
       ],
       "free-nodes": [
         {
           "available": 8,
-          "after_dedup": 10,
-          "availability_rate": 80.0,
-          "date": "2026-12-26"
-        },
-        {
-          "available": 8,
           "after_dedup": 8,
           "availability_rate": 100.0,
           "date": "2026-12-26"
@@ -495355,6 +496581,12 @@
           "after_dedup": 10,
           "availability_rate": 80.0,
           "date": "2026-12-28"
+        },
+        {
+          "available": 8,
+          "after_dedup": 8,
+          "availability_rate": 100.0,
+          "date": "2026-12-29"
         }
       ],
       "free18": [
@@ -495368,12 +496600,6 @@
           "available": 0,
           "after_dedup": 0,
           "availability_rate": 0.0,
-          "date": "2026-12-26"
-        },
-        {
-          "available": 0,
-          "after_dedup": 0,
-          "availability_rate": 0.0,
           "date": "2026-12-27"
         },
         {
@@ -495417,21 +496643,16 @@
           "after_dedup": 0,
           "availability_rate": 0.0,
           "date": "2026-12-28"
+        },
+        {
+          "available": 0,
+          "after_dedup": 0,
+          "availability_rate": 0.0,
+          "date": "2026-12-29"
         }
       ]
     },
     "quality_history": [
-      {
-        "date": "2026-12-25",
-        "total_parsed": 526,
-        "total_available": 526,
-        "excluded": 0,
-        "jitter_excluded": 0,
-        "truncated": 299,
-        "output_count": 150,
-        "availability_rate": 100.0,
-        "avg_latency_ms": 126
-      },
       {
         "date": "2026-12-26",
         "total_parsed": 534,
@@ -495574,6 +496795,17 @@
         "output_count": 150,
         "availability_rate": 99.9,
         "avg_latency_ms": 72
+      },
+      {
+        "date": "2026-12-29",
+        "total_parsed": 403,
+        "total_available": 295,
+        "excluded": 2,
+        "jitter_excluded": 106,
+        "truncated": 93,
+        "output_count": 150,
+        "availability_rate": 73.2,
+        "avg_latency_ms": 160
       }
     ]
   },
