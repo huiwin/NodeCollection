@@ -6,7 +6,28 @@ log-level: info
 external-controller: :9090
 proxies:
 - name: 🇩🇪 01
-  server: 64.204.147.62
+  server: 64.204.147.189
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 02
+  server: a-3f5364904830.cuivert.ir
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  udp: true
+- name: 🇺🇸 03
+  server: 38.91.101.118
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 04
+  server: 173.232.201.35
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,59 +36,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: 🇯🇵 02
-  server: 8.216.7.48
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: '03'
-  server: 202.50.253.56
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '04'
-  server: 202.50.253.83
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '05'
-  server: 202.50.253.74
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '06'
-  server: 202.50.253.60
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
+- name: 🇩🇪 05
+  server: ja262.magiclampcloud.cn
+  port: 59443
+  type: trojan
+  password: 970cff306f67f10cb3aa6cad2f73c2e2
+  sni: ja262.magiclampcloud.cn
   skip-cert-verify: true
   udp: true
-- name: '07'
-  server: 185.164.175.44
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
+- name: 🇩🇪 06
+  server: tyy129.magiclampcloud.com
+  port: 59443
+  type: trojan
+  password: e1cb7ebf88a4b935a9ccc5378660ecc2
+  sni: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪 07
+  server: ja262.magiclampcloud.cn
+  port: 59443
+  type: trojan
+  password: 43deb843e3f5da502d0b394995fc42d2
+  sni: ja262.magiclampcloud.cn
   skip-cert-verify: true
   udp: true
 - name: 🇩🇪 08
   server: ja262.magiclampcloud.cn
   port: 59443
   type: trojan
-  password: 43deb843e3f5da502d0b394995fc42d2
+  password: 2fa9fbc5087f5905380fcac2479e2156
   sni: ja262.magiclampcloud.cn
   skip-cert-verify: true
   udp: true
@@ -80,29 +77,13 @@ proxies:
   skip-cert-verify: true
   udp: true
 - name: 🇩🇪 10
-  server: 118.253.167.243
-  port: 59443
-  type: trojan
-  password: 14bac0e43c849123ccb0fd0690f24316
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 11
-  server: ja262.magiclampcloud.cn
-  port: 59443
-  type: trojan
-  password: 23516889fd0914ecce15d80d60365c09
-  sni: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 12
   server: tyy129.magiclampcloud.com
   port: 59443
   type: trojan
   password: 367473e73056a0192925e43298b88201
   skip-cert-verify: true
   udp: true
-- name: 🇩🇪 13
+- name: 🇩🇪 11
   server: tyy129.magiclampcloud.com
   port: 59443
   type: trojan
@@ -110,7 +91,30 @@ proxies:
   sni: tyy129.magiclampcloud.com
   skip-cert-verify: true
   udp: true
+- name: 🇩🇪 12
+  server: tyy129.magiclampcloud.com
+  port: 59443
+  type: trojan
+  password: ad2ac27a9fa52023755a961d77632f23
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪 13
+  server: 118.253.167.243
+  port: 59443
+  type: trojan
+  password: 14bac0e43c849123ccb0fd0690f24316
+  sni: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  udp: true
 - name: 🇩🇪 14
+  server: ja262.magiclampcloud.cn
+  port: 59443
+  type: trojan
+  password: 23516889fd0914ecce15d80d60365c09
+  sni: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  udp: true
+- name: 🇩🇪 15
   server: tyy129.magiclampcloud.com
   port: 59443
   type: trojan
@@ -118,38 +122,7 @@ proxies:
   sni: tyy129.magiclampcloud.com
   skip-cert-verify: true
   udp: true
-- name: 🇩🇪 15
-  server: ja262.magiclampcloud.cn
-  port: 59443
-  type: trojan
-  password: 2fa9fbc5087f5905380fcac2479e2156
-  sni: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 16
-  server: tyy129.magiclampcloud.com
-  port: 59443
-  type: trojan
-  password: e1cb7ebf88a4b935a9ccc5378660ecc2
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 17
-  server: tyy129.magiclampcloud.com
-  port: 59443
-  type: trojan
-  password: ad2ac27a9fa52023755a961d77632f23
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 18
-  server: tyy129.magiclampcloud.com
-  port: 59443
-  type: trojan
-  password: 35d0b407d742f02e3aceaa9c28f60e15
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  udp: true
-- name: '19'
+- name: '16'
   server: rn.orangebeta.pp.ua
   port: 53961
   type: vmess
@@ -206,12 +179,12 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇩🇪 01
-  - 🇯🇵 02
-  - '03'
-  - '04'
-  - '05'
-  - '06'
-  - '07'
+  - 🇳🇱 02
+  - 🇺🇸 03
+  - 🇺🇸 04
+  - 🇩🇪 05
+  - 🇩🇪 06
+  - 🇩🇪 07
   - 🇩🇪 08
   - 🇩🇪 09
   - 🇩🇪 10
@@ -220,10 +193,7 @@ proxy-groups:
   - 🇩🇪 13
   - 🇩🇪 14
   - 🇩🇪 15
-  - 🇩🇪 16
-  - 🇩🇪 17
-  - 🇩🇪 18
-  - '19'
+  - '16'
 - name: 🇭🇰 香港节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -244,7 +214,7 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 🇯🇵 02
+  - DIRECT
 - name: 🇸🇬 新加坡节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -258,7 +228,8 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - DIRECT
+  - 🇺🇸 03
+  - 🇺🇸 04
 - name: 🇰🇷 韩国节点
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -280,6 +251,9 @@ proxy-groups:
   tolerance: 50
   proxies:
   - 🇩🇪 01
+  - 🇩🇪 05
+  - 🇩🇪 06
+  - 🇩🇪 07
   - 🇩🇪 08
   - 🇩🇪 09
   - 🇩🇪 10
@@ -288,9 +262,6 @@ proxy-groups:
   - 🇩🇪 13
   - 🇩🇪 14
   - 🇩🇪 15
-  - 🇩🇪 16
-  - 🇩🇪 17
-  - 🇩🇪 18
 - name: 🇫🇷 法国节点
   type: url-test
   url: http://www.gstatic.com/generate_204
